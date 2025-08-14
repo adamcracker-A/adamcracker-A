@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**adamcracker-A/adamcracker-A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I'm Adam, a full-stack development student passionate about making ideas into fast, real projects.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I’m currently learning Laravel, and practicing React.
+- 💻 I love building front-end and back-end projects.
+
+- ⚡ Outside of code, you'll find me training, watching youtube, i also enjoy chess a lot!
+
+-  Fun fact:
+  .  I can touch the ground with my hands while my legs are straight.
+  .  I don't like coffee.
+  .  I love cats 🐈.
