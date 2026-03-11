@@ -11,4 +11,3 @@ I'm Adam, a full-stack development student passionate about making ideas into fa
 -  Fun fact:
     -  I can touch the ground with my hands while my legs are straight.
     -  I don't like coffee.
-    -  I love cats 🐈.
